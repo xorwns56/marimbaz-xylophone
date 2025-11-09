@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 17cd6c9247494244398f40224ad3cd04
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - backBtn: {instanceID: 0}
+  - flagBtn: {instanceID: 0}
+  - playBtn: {instanceID: 0}
+  - upBtn: {instanceID: 0}
+  - timeBtn: {instanceID: 0}
+  - downBtn: {instanceID: 0}
+  - readBtn: {instanceID: 0}
+  - writeBtn: {instanceID: 0}
+  - line: {instanceID: 0}
+  - malletPrefab: {instanceID: 0}
+  - meteorPrefab: {instanceID: 0}
+  - hitPrefab: {instanceID: 0}
+  - breakPrefab: {instanceID: 0}
+  - marimba: {instanceID: 0}
+  - marimbaCam: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
